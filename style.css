@@ -17,3 +17,11 @@ header, main {
   padding: 1.5rem;
 }
 a { color: var(--accent); }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fg: #e6e6e6;
+    --bg: #16171b;
+    --accent: #8aa2ff;
+  }
+}
