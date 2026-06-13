@@ -1,4 +1,5 @@
 [
+  { "slug": "caching-is-hard", "title": "Caching, and the two hard things", "date": "2026-04-11" },
   { "slug": "reading-source", "title": "Reading source to learn a language", "date": "2026-02-18" },
   { "slug": "shipping-small", "title": "In praise of shipping small", "date": "2026-01-08" },
   { "slug": "tui-layouts", "title": "Notes on terminal UI layout", "date": "2025-11-20" },
